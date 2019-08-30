@@ -20,3 +20,4 @@ If the simulation is too slow in docker or VM, you can use a recorded dataset fo
 ```bash
 $ roslaunch visual_odometry sim_stereo_vo.launch play_bag:=true play_bag_file:=datasets/gazebo/gazebo_stereo_camera.bag
 ```
+![vo_sim.png](https://github.com/Kapernikov/tech-session-visual-odometry/blob/master/media/vo_sim.png)
