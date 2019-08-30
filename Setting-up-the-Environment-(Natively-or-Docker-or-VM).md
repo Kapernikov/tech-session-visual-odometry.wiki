@@ -51,4 +51,4 @@ In the next screen you can change some settings such as allocated CPU cores or R
 Log in to user: kapernikov with password: kapernikov
 
 ![vbox1.png](media/vbox1.png)
-![media/vbox2.png](media/vbox2.png)
+![vbox2.png](media/vbox2.png)
