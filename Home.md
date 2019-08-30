@@ -6,7 +6,7 @@ Here you can find how to setup your environment to be able to use the provided c
 3. [Simulated Stereo Camera Calibration](https://github.com/Kapernikov/tech-session-visual-odometry/wiki/Simulated-Stereo-Camera-Calibration)
 4. [Visual Odometry in a Simulated Environment](https://github.com/Kapernikov/tech-session-visual-odometry/wiki/Visual-Odometry-in-a-Simulated-Environment)
 5. [Visual SLAM in a Simulated Environment](https://github.com/Kapernikov/tech-session-visual-odometry/wiki/Visual-SLAM-in-a-Simulated-Environment)
-6. Visual SLAM on a Real World Dataset
+6. [Visual SLAM on a Real World Dataset](https://github.com/Kapernikov/tech-session-visual-odometry/wiki/Visual-SLAM-on-a-Real-World-Dataset)
 7. Trajectory Accuracy and Error Evaluation
 8. Experimenting with Different algorithms and Parameters
 
