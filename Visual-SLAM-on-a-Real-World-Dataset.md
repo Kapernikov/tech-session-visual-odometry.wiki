@@ -11,7 +11,7 @@ KITTI Vision Benchmark Suite is a project by Karlsruhe Institute of Technology a
 $ roslaunch visual_odometry kitti_dataset_vslam.launch
 ```
 
-![kitti.png]
+![kitti.png](https://github.com/Kapernikov/tech-session-visual-odometry/blob/master/media/kitti.png)
 
 As you can see the estimated trajectory is not identical to the ground truth.  
 
