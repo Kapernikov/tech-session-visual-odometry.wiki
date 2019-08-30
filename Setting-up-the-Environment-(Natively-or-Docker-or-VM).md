@@ -1,4 +1,3 @@
-# Setting up the Environment (Natively or Docker or VM)
 ## Setting up the environment natively in an Ubuntu 18.04 machine
 1. Install ROS Melodic Morenia (desktop full): wiki.ros.org/melodic/Installation/Ubuntu
 2. Install catkin tools:
