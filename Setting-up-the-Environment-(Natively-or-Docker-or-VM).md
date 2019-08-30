@@ -49,3 +49,6 @@ $ ./docker_connect.sh
 In the next screen you can change some settings such as allocated CPU cores or RAM. Allocate at least half of your system’s resources. For example, for a system with 4 CPU cores and 8GB RAM, allocate at least 2 cores and 4GB RAM. Click next and the virtual machine will be imported.
 4. Then select it in the Virtual-Box manager and start it
 Log in to user: kapernikov with password: kapernikov
+
+![media/vbox1.png]
+![media/vbox2.png]
