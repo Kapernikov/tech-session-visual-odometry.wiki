@@ -50,5 +50,5 @@ In the next screen you can change some settings such as allocated CPU cores or R
 4. Then select it in the Virtual-Box manager and start it
 Log in to user: kapernikov with password: kapernikov
 
-![vbox1.png](media/vbox1.png)
-![vbox2.png](media/vbox2.png)
+![vbox1.png](https://github.com/Kapernikov/tech-session-visual-odometry/blob/master/media/vbox1.png)
+![vbox2.png](https://github.com/Kapernikov/tech-session-visual-odometry/blob/master/media/vbox2.png)
